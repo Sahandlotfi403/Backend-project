@@ -1,0 +1,25 @@
+# محیط مجازی
+backenv/
+venv/
+.venv/
+
+# فایل‌های ساخته‌شده‌ی پایتون
+__pycache__/
+*.py[cod]
+
+# Django
+*.log
+db.sqlite3
+/media/
+/staticfiles/
+
+# رمزها و تنظیمات محرمانه
+.env
+
+# تنظیمات ویرایشگرها
+.idea/
+.vscode/
+
+# فایل‌های ویندوز
+Thumbs.db
+desktop.ini
